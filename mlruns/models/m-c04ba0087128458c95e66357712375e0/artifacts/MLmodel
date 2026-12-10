@@ -1,0 +1,50 @@
+artifact_path: mlruns/models/m-c04ba0087128458c95e66357712375e0/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.6
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-c04ba0087128458c95e66357712375e0
+model_size_bytes: 719463
+model_uuid: m-c04ba0087128458c95e66357712375e0
+prompts: null
+run_id: 4a35f5623ece479daca51c799f611b35
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "V1", "required": true}, {"type": "double",
+    "name": "V2", "required": true}, {"type": "double", "name": "V3", "required":
+    true}, {"type": "double", "name": "V4", "required": true}, {"type": "double",
+    "name": "V5", "required": true}, {"type": "double", "name": "V6", "required":
+    true}, {"type": "double", "name": "V7", "required": true}, {"type": "double",
+    "name": "V8", "required": true}, {"type": "double", "name": "V9", "required":
+    true}, {"type": "double", "name": "V10", "required": true}, {"type": "double",
+    "name": "V11", "required": true}, {"type": "double", "name": "V12", "required":
+    true}, {"type": "double", "name": "V14", "required": true}, {"type": "double",
+    "name": "V16", "required": true}, {"type": "double", "name": "V17", "required":
+    true}, {"type": "double", "name": "V18", "required": true}, {"type": "double",
+    "name": "V19", "required": true}, {"type": "double", "name": "V20", "required":
+    true}, {"type": "double", "name": "V21", "required": true}, {"type": "double",
+    "name": "V23", "required": true}, {"type": "double", "name": "V27", "required":
+    true}, {"type": "double", "name": "V28", "required": true}, {"type": "double",
+    "name": "Hora", "required": true}, {"type": "double", "name": "Amount_log", "required":
+    true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-10 00:54:21.232634'
