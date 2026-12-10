@@ -1,4 +1,4 @@
-artifact_path: mlruns/models/m-3efb394e1c97408796b4a61812d99a89/artifacts
+artifact_path: mlruns/models/m-937741bcf658410da6d5321fa6a1a16b/artifacts
 flavors:
   python_function:
     env:
@@ -16,11 +16,11 @@ flavors:
     skops_trusted_types: null
 is_signature_from_type_hint: false
 mlflow_version: 3.18.0
-model_id: m-3efb394e1c97408796b4a61812d99a89
+model_id: m-937741bcf658410da6d5321fa6a1a16b
 model_size_bytes: 850859
-model_uuid: m-3efb394e1c97408796b4a61812d99a89
+model_uuid: m-937741bcf658410da6d5321fa6a1a16b
 prompts: null
-run_id: 3db27c6443fa4c3ab9a6f9034b19ff2b
+run_id: 484ed7bcf0a34c6db67c47068128f77a
 saved_input_example_info:
   artifact_path: input_example.json
   pandas_orient: split
@@ -51,4 +51,4 @@ signature:
   outputs: '[{"type": "long", "required": true}]'
   params: null
 type_hint_from_example: false
-utc_time_created: '2026-12-08 21:54:13.855660'
+utc_time_created: '2026-12-10 00:18:59.113968'
