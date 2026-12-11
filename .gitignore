@@ -1,0 +1,12 @@
+# Dataset (pesa ~144 MB, supera el limite de GitHub)
+CREDITCARD-DATASET/*.csv
+CREDITCARD-DATASET/*.zip
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Archivo temporal de copia
+mlruns.tgz
